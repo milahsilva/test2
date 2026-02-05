@@ -1,0 +1,46 @@
+body {
+  font-family: "Helvetica", Arial, sans-serif;
+  background: #ffe6f0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 20px 60px;
+}
+h1,
+h2,
+h3 {
+  text-align: center;
+  color: #c2185b;
+}
+.section {
+  background: #ffffffcc;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+.timeline-item {
+  margin-bottom: 15px;
+}
+.heart {
+  color: #e91e63;
+}
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+ul li::before {
+  content: "♥ ";
+  color: #e91e63;
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9em;
+  color: #777;
+}
